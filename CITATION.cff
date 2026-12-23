@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these examples, please cite the accompanying paper."
+title: "How Does a Computer Check a Mathematical Proof?"
+type: software
+authors:
+  - family-names: Hilpisch
+    given-names: Yves J.
+repository-code: "https://github.com/yhilpisch/proofscode"
+preferred-citation:
+  type: report
+  title: "How Does a Computer Check a Mathematical Proof? Building a Small Proof Assistant in Python, from Function Composition to Compound Interest"
+  authors:
+    - family-names: Hilpisch
+      given-names: Yves J.
+  institution:
+    name: The Python Quants
+  year: 2026
+  url: "https://hilpisch.com/proofs.pdf"
